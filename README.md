@@ -2,26 +2,27 @@
 
 *Pilot for Automatic, Fast, and, Efficient CUDA Code Generation*
 
-**[Introduction](http://www.kernelpilot.com/index.php/introduction/)**
 
-**[Documents](http://www.kernelpilot.com/index.php/documents/)**
+## Try the Tool [[Link](https://www.kernelpilot.com/playground)]
 
-**Generated Samples:** 
+
+## Instructions [[Link]()]
+
+
+## Generated Samples
 
 - [Basic CUDA Kernel Benchmark](https://github.com/KernelPilot/KernelPilot-V1-Basic-CUDA-Samples)
 
 - [TensorRT Layer Benchmark](https://github.com/KernelPilot/KernelPilot-V1-TensorRT-Samples)
 
-
-**Try the Tool:**
-
-- [Server 1](https://huggingface.co/spaces/KernelPilot/KernelPilot-V1-Sever1)
-
-- [Server 2](https://huggingface.co/spaces/KernelPilot/KernelPilot-V1-Server2)
-
 ## News
 
-- [2025/08/08] We release Kernel Pilot V1.0!
+- [2025/12/29] Our new website is now live!
+
+- [2025/11/10] We release KernelPilot-Optimizer!
+
+- [2025/08/08] We release KernelPilot V1.0!
+
 
 ## Contact
 
